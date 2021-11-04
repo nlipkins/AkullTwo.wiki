@@ -4,4 +4,4 @@ This level takes place on these same prison grounds. You as the player will play
 
 You'll go through a series of gates and rooms, all containing their own obstacles. These obstacles could include enemies, specific level design or maybe even nothing at all. The way you perceive the suspense as a player is up to you. At the end, you should exit alive and well. 
 
-The wads used for this specific level were geared more towards a
+The wads used for this specific level were geared more towards the intended experience for the player and the story behind the map. I want the player to feel like he's/she's completely alone within the walls of the prison. This will only be interrupted by what's lurking in the dark. I also want the player to actually feel like they're there to actually scavenge for materials, to feel survival.
