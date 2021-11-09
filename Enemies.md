@@ -2,7 +2,7 @@ The enemies I chose for this level strongly correlates to the lore of the story.
 
 **Ranged**
 
-Insert image here
+![Grunt/Zombie Corrections Officer](https://i.imgur.com/qmcAF5G.png)
 
 **Melee**
 
