@@ -6,7 +6,7 @@ The enemies I chose for this level strongly correlates to the lore of the story.
 
 **Melee**
 
-Insert image here
+![Rottweiler/Zombie Dog](https://i.imgur.com/hDj7MYI.png)
 
 **Swarmer**
 
