@@ -7,46 +7,48 @@ Insert diagram here
 ## Narrative
 The player will be loaded into the level, with the waiting room of the prison being their first sight. 
 
-**Gameplay**
+## Gameplay
 
 # 2. Check-In
 
-**Narrative**
+## Narrative
 The player will be loaded into the level, with the waiting room of the prison being their first sight. 
 
-**Gameplay**
+## Gameplay
 
 # 3. Visiting Area
 
-**Narrative**
+## Narrative
 The player will be loaded into the level, with the waiting room of the prison being their first sight. 
 
-**Gameplay**
+## Gameplay
 
 # 4. "The Yard"
 
-**Narrative**
+## Narrative
 The player will be loaded into the level, with the waiting room of the prison being their first sight. 
 
-**Gameplay**
+## Gameplay
 
 # 5. Hallway Leading to Cells
 
-**Narrative**
+## Narrative
+
 The player will be loaded into the level, with the waiting room of the prison being their first sight. 
 
-**Gameplay**
+## Gameplay
 
 # 6. Cafeteria
 
-**Narrative**
+## Narrative
+
 The player will be loaded into the level, with the waiting room of the prison being their first sight. 
 
-**Gameplay**
+## Gameplay
 
 # 7. Side of Building
 
-**Narrative**
+## Narrative
 The player will be loaded into the level, with the waiting room of the prison being their first sight. 
 
-**Gameplay**
+## Gameplay
