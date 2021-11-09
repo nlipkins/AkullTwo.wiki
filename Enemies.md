@@ -15,8 +15,7 @@ The enemies I chose for this level strongly correlates to the lore of the story.
 
 **Swarmer**
 
-Insert Image here
-
+![Scrag](https://i.imgur.com/OSBQOcL.png)
 
 
 **Heavy**
