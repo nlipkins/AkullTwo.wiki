@@ -10,8 +10,8 @@ The enemies I chose for this level strongly correlates to the lore of the story.
 
 **Swarmer**
 
-Insert image here
+Insert Image here
 
 **Heavy**
 
-Insert image here
+![Shambler/Heavy Infected](https://i.imgur.com/r9XrykK.png)
