@@ -1,0 +1,1 @@
+This is the Areas and Bubble Diagram wiki!
