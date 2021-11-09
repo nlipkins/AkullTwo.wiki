@@ -2,5 +2,5 @@ With the help of my theme, I came up with seven areas that the player will have 
 
 Insert diagram here
 
-<1. Waiting Room>
+# 1. Waiting Room
 The player will be loaded into the level, with the waiting room of the prison being their first sight. 
