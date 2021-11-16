@@ -15,9 +15,11 @@ On this wiki you'll be able to take a look at rough 2D top-down maps of two spec
 
 # Area #2 - Hallway Leading to Cells
 
-Include Topdown Image here
+![Akull - Hallway Leading to Cells](https://i.imgur.com/fXOzKPz.jpeg)
 
 **Walkthrough**:
 
 1. Player enters the hallway.
 2. Player may choose either route, each have similar consequences but different words. Regardless the player is moving forward. Thye either are going up the stairs on down the path directly ahead.
+3. You as the player enter the meat of the area. Whether you take the stairs or continue towards the middle, you'll be met with enemies you'll need to defeat in order to advance.
+4. Once all of the enemies have been taken down, this is where you'd advance onto the next area.
