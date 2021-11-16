@@ -19,4 +19,5 @@ Include Topdown Image here
 
 **Walkthrough**:
 
-1. 
+1. Player enters the hallway.
+2. Player may choose either route, each have similar consequences but different words. Regardless the player is moving forward. Thye either are going up the stairs on down the path directly ahead.
