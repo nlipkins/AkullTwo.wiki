@@ -6,7 +6,7 @@ On this wiki you'll be able to take a look at rough 2D top-down maps of two spec
 
 Include Topdown Image here
 
-## Walkthrough:
+**Walkthrough**:
 
 1. 
 
@@ -14,6 +14,6 @@ Include Topdown Image here
 
 Include Topdown Image here
 
-## Walkthrough:
+**Walkthrough**:
 
 1. 
