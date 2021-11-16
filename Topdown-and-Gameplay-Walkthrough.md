@@ -4,11 +4,14 @@ On this wiki you'll be able to take a look at rough 2D top-down maps of two spec
 
 # Area #1 - Visiting Area
 
-Include Topdown Image here
-
+![Akull - Visiting Area (Top-Down Map)](https://i.imgur.com/vXUMLVO.jpeg)
 **Walkthrough**:
 
-1. 
+1. The player enters the visiting area.
+2. Player goes into corridor and enters first room to collect armor and new weapon.
+3. The player then goes into the empty room to face the two enemies that have spawned on her/him. (Easier enemies so the player will not be overwhelmed)
+4. Once the player is done with the previous gunfight, they'll seek refuge in the area across from them.
+5. Once the player is done with the second hallway, they'll be forced to deal with the delayed spawned enemies before they can complete the area.
 
 # Area #2 - Hallway Leading to Cells
 
