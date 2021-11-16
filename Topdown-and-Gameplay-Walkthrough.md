@@ -10,7 +10,7 @@ Include Topdown Image here
 
 1. 
 
-# Area #2 - Check-In
+# Area #2 - Hallway Leading to Cells
 
 Include Topdown Image here
 
