@@ -7,7 +7,8 @@ These metrics are according to player distance.
 * Shambler - 28 Quake units (Grid 16)
 * Zombie - 23 Quake units (Grid 16)
 ## Player Character Metrics
-
+Standard jump forward - 
+Difficult jump forward -
 ## Architecture Metrics
 The metrics for a basic set of stairs are as follows:
 - Stair height = 1 Quake unit (Grid 8)
