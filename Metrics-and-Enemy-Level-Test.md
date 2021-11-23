@@ -18,4 +18,7 @@ The metrics for a basic hallway is as follows:
 First of all, I clarify what I mean by "basic metrics". Throughout the level, there will be a variety of twists and turns that include different orientations. What I mean by orientations is basically how the player's view is effected. For example, the hallway height within the Hallway between the Cells and the Visiting Room will be drastically different.
 
 Second of all, there needs to be some clarification on how these metrics were collected. A perfect example is within the screenshot below.
+
 ![Dog Test](https://i.imgur.com/YIyupiH.png)
+
+I created a small test map with specific areas catered to what needed to be tested as far as metrics. So in the example above, it shows how one of the enemy archetypes were tested for the game. I allowed for the game to compile and determine if this was the correct flow of the gunfight with that archetype that I was aiming for. This was done with the remaining archetypes as well, whose metrics are listed above.
