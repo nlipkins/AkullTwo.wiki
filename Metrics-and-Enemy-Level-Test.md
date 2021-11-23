@@ -15,3 +15,7 @@ The metrics for a basic hallway is as follows:
 - Hallway height =
 - Hallway width = 11 Quake units (Grid 16)
 ## Clarification
+First of all, I clarify what I mean by "basic metrics". Throughout the level, there will be a variety of twists and turns that include different orientations. What I mean by orientations is basically how the player's view is effected. For example, the hallway height within the Hallway between the Cells and the Visiting Room will be drastically different.
+
+Second of all, there needs to be some clarification on how these metrics were collected. A perfect example is within the screenshot below.
+![Dog Test]()
