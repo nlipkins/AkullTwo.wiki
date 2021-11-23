@@ -1,10 +1,11 @@
 On this page, you'll discover all of the basic metrics within this level. Please note that throughout the level these metrics are subject to change due to the objective of the area, but changes won't be drastic. With that being said, let's start with Enemy metrics.
 
 ## Enemy Metrics
-* Knight - 
-* Dog - 
-* Shambler - 
-* Grunt -
+These metrics are according to player distance.
+* Knight - 26 Quake units (Grid 16)
+* Dog -  42 Quake units (Grid 16)
+* Shambler - 28 Quake units (Grid 16)
+* Zombie - 23 Quake units (Grid 16)
 ## Player Character Metrics
 
 ## Architecture Metrics
