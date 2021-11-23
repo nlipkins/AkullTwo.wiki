@@ -13,6 +13,7 @@ These metrics are according to player distance.
 The metrics for a basic set of stairs are as follows:
 - Stair height = 1 Quake unit (Grid 8)
 - Stair length = 8 Quake units (Grid 8)
+
 The metrics for a basic hallway is as follows:
 - Hallway height =
 - Hallway width = 11 Quake units (Grid 16)
