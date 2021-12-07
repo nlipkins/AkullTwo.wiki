@@ -1,1 +1,7 @@
-This is my Greybox wiki.
+The greyboxing of the Akull Prison was a lot more informative than I thought it was going to be, just for myself. Prior to the greyboxing, there were maps created to plan out exactly what was going to happen in terms of the overall flow of the map. As I began to build out this map, almost EVERYTHING changed.
+
+The overall goal of the map is to put the player in the perspective of one of the four occupants of the land, while learning more about the story. This would include secret paths, different ways to complete certain areas and more. There was meant to be a certain flow to the map while also have an eqillbrium between narrative and active gameplay. As the map was being built out, I could see that the plans were shifting farther away from the goals. This included some improvising. 
+
+I include this in this section for a reason. Throughout this repository, I want you to view it as a sort of "evolution" of how the map was formed. I advise you to view the repository and grasp every detail before truly soaking in the map. I'm sure you'll enjoy it more once it's completed. For now, you should watch the video that is a brief walkthrough of the greyboxing and how this map was designed overall. Click the image below for access.
+
+[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=vC_EfO2_oPQ)](https://www.youtube.com/watch?v=vC_EfO2_oPQ)
