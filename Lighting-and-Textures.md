@@ -1,0 +1,1 @@
+This is the Lighting and Textures wiki.
