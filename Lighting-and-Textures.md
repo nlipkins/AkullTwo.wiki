@@ -1,1 +1,5 @@
-This is the Lighting and Textures wiki.
+The process of determining the textures and lights for the level was once again attributed to the lore with the level. I wanted to be immersed within the level as much as possible without having to do actionable steps to officially "experience" the level.
+
+The gameplay is separate from this in a sense that the player never actually absorbs the gameplay like designers would like to think. There are even some instances where we design our games in a way that the player should interpret it. Those efforts can then be used in a totally way than we envisioned. In lamer terms, the player is playing the game in a way it was not designed. 
+
+For this level, I did use a custom wad that communicates the theme. In terms of the first release, the lighting efforts were not published. There is a reason for this. The only way to explain it is that the textures needed to be correct, and that took a lot of effort. In a later release, lighting will be added to the map and the map will be gorgeous.
