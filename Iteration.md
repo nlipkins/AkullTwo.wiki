@@ -1,1 +1,7 @@
-This is the Iteration wiki.
+## Iteration from Playtests
+
+Surprisingly, there wasn't much that needed to be changed/edited. Two things that I did find interesting based on the comments from the playtests were the need for more verticality and the love of the pacing. 
+
+As for the verticality, it seemed as if it needed more added to the map itself. That is something I considered in the beginning as I was building out the map. What I really find interesting about this observation is that it wasn't the exact idea of verticality that was missing. It was verticality not being obvious, which is something I wanted to accomplish within the level. I decided not to add obvious verticality in the level because of the fact that art is always going to be interpreted different ways. It would be something that would relate to the desired playstyle, which in turn focuses on the targeted audience.
+
+The second thing was the love of the pacing. As I was building out the level, I will admit that some parts felt too repetitive. The few tweaks within each area really made a big difference, and I decided to use those same techniques throughout the level. That also contributed to the madness of the lore being injected into the design, which I also thought might've been an issue. It was actually a good addition to the design and it's definitely something worth noting.
